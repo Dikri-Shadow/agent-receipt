@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "receipt_id": "00000000-0000-4000-8000-000000000001",
+  "sequence": 1,
+  "agent_id": "agen-contoh",
+  "task_id": "riset-harga-contoh",
+  "marker": "CONTOH-0001",
+  "brief_hash": "04f2749b20a724df1a86a437df8d503cc491c96aaf9f458d49a39b438ae12b44",
+  "result_hash": "8973593901541fc7c63532350d41e8a90d57ce3249cf31f06813537c6f0fe8d8",
+  "evidence": [
+    {
+      "type": "link",
+      "value": "https://example.com/sumber-contoh"
+    },
+    {
+      "type": "note",
+      "value": "contoh fiktif untuk dokumentasi"
+    }
+  ],
+  "status": "success",
+  "created_at": "2026-12-07T00:00:00+00:00",
+  "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+  "receipt_hash": "a8a19e8298c36ed99b6bed6f31beeac174499aca0798d5302ba29d021237ffea",
+  "signature": "3cbcc2078b677df44d058f50031c3c38f1277929142d474e553cb790ac900065"
+}

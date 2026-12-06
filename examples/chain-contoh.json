@@ -1,0 +1,48 @@
+[
+  {
+    "schema_version": "1",
+    "receipt_id": "00000000-0000-4000-8000-000000000001",
+    "sequence": 1,
+    "agent_id": "agen-contoh",
+    "task_id": "riset-harga-contoh",
+    "marker": "CONTOH-0001",
+    "brief_hash": "04f2749b20a724df1a86a437df8d503cc491c96aaf9f458d49a39b438ae12b44",
+    "result_hash": "8973593901541fc7c63532350d41e8a90d57ce3249cf31f06813537c6f0fe8d8",
+    "evidence": [
+      {
+        "type": "link",
+        "value": "https://example.com/sumber-contoh"
+      },
+      {
+        "type": "note",
+        "value": "contoh fiktif untuk dokumentasi"
+      }
+    ],
+    "status": "success",
+    "created_at": "2026-12-07T00:00:00+00:00",
+    "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "receipt_hash": "a8a19e8298c36ed99b6bed6f31beeac174499aca0798d5302ba29d021237ffea",
+    "signature": "3cbcc2078b677df44d058f50031c3c38f1277929142d474e553cb790ac900065"
+  },
+  {
+    "schema_version": "1",
+    "receipt_id": "00000000-0000-4000-8000-000000000002",
+    "sequence": 2,
+    "agent_id": "agen-contoh",
+    "task_id": "audit-pesan-contoh",
+    "marker": "CONTOH-0002",
+    "brief_hash": "86cc54ccb69c5e1cdeeef085590d6d41b19265c2c4b786f4ab0b07f59d2423db",
+    "result_hash": "5d68b49933866561e52532e6dbdaa7f24228f389238c4033b11ffc94710fc842",
+    "evidence": [
+      {
+        "type": "note",
+        "value": "contoh fiktif untuk dokumentasi"
+      }
+    ],
+    "status": "success",
+    "created_at": "2026-12-07T01:00:00+00:00",
+    "previous_hash": "a8a19e8298c36ed99b6bed6f31beeac174499aca0798d5302ba29d021237ffea",
+    "receipt_hash": "249cc1d469c712b908406328603c34e7454ea17ac23a91b7b1f6812e406bb980",
+    "signature": "938724b55fc6584018dbecfb3fe65b0c996c9c0967dc618c83f1efb83618916a"
+  }
+]
