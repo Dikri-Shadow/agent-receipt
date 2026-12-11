@@ -197,5 +197,18 @@ class TestEksporDanCli(unittest.TestCase):
                 os.environ.pop(ar.KEY_ENV, None)
 
 
+class TestContohCeritaBasi(unittest.TestCase):
+    def test_contoh_basi_jalan_dan_mendeteksi(self):
+        import subprocess
+        root = Path(__file__).resolve().parent.parent
+        hasil = subprocess.run(
+            [sys.executable, str(root / "examples" / "cerita-basi.py")],
+            capture_output=True, text=True, cwd=root)
+        self.assertEqual(hasil.returncode, 0, hasil.stderr)
+        self.assertIn("marker dobel 'HARGA-SENIN-01'", hasil.stdout)
+        self.assertIn("audit ok = True", hasil.stdout)
+        self.assertIn("isi receipt sudah berubah", hasil.stdout)
+
+
 if __name__ == "__main__":
     unittest.main()

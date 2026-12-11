@@ -11,6 +11,35 @@ setelahnya. Kalo kamu mendelegasikan tugas ke agen, manusia, atau tim,
 kamu butuh tanda terima yang mengikat apa yang diminta, apa yang
 dihasilkan, dan buktinya, dalam urutan yang tidak bisa diutak-atik.
 
+## Coba semenit: lihat hasil basi ketahuan
+
+Tanpa pasang apa pun, dari akar repo:
+
+```bash
+python3 examples/cerita-basi.py
+```
+
+Cerita fiktifnya: Senin agen cek harga dan hasilnya segar. Selasa
+tugas yang sama diulang, tapi agen mengembalikan hasil lama lengkap
+dengan marker Senin. Tanpa receipt dua laporan itu kelihatan
+sama-sama beres. Keluarannya:
+
+```text
+1. hasil segar Senin, lalu hasil lama dipakai ulang Selasa:
+   ketahuan: receipt ke-2 (...): marker dobel 'HARGA-SENIN-01', sudah dipakai receipt ke-1, hasil lama mungkin dipakai ulang
+2. marker baru + hasil baru: audit ok = True
+3. hash hasil diubah diam-diam:
+   ketahuan: receipt_hash tidak cocok, isi receipt sudah berubah
+```
+
+Marker itu nonce sekali pakai yang diterbitkan pemberi tugas, bukan
+dipilih agennya. CLI menolak marker yang sudah dipakai, dan audit
+rantai menandai marker dobel sebagai sinyal hasil lama dipakai ulang
+(replay). Kalo kamu sudah coba dan ada bagian yang membingungkan,
+buka issue, itu umpan balik yang paling dibutuhkan proyek ini
+sekarang. Belum ada pengguna luar yang tercatat, jadi issue pertama
+beneran berarti.
+
 ## Cara kerjanya
 
 Setiap tugas menghasilkan satu receipt JSON berisi:
