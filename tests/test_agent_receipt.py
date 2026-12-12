@@ -210,5 +210,16 @@ class TestContohCeritaBasi(unittest.TestCase):
         self.assertIn("isi receipt sudah berubah", hasil.stdout)
 
 
+class TestRantaiNyata(unittest.TestCase):
+    def test_rantai_nyata_20261212_audit_sah(self):
+        root = Path(__file__).resolve().parent.parent
+        chain = json.loads(
+            (root / "examples" / "rantai-nyata-2026-12-12.json")
+            .read_text(encoding="utf-8"))
+        audit = ar.audit_chain(chain, key="kunci-demo-bukan-rahasia")
+        self.assertTrue(audit["ok"], audit["problems"])
+        self.assertEqual(audit["total"], 2)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -40,6 +40,23 @@ buka issue, itu umpan balik yang paling dibutuhkan proyek ini
 sekarang. Belum ada pengguna luar yang tercatat, jadi issue pertama
 beneran berarti.
 
+## Dipakai beneran, bukan cuma contoh
+
+12 Desember 2026 alat ini dipakai buat mencatat kerja agen beneran di
+proyek pemiliknya: cek trafik tiga repo unggulan dan hasil tes repo
+ini sendiri. Rantainya disimpan di
+`examples/rantai-nyata-2026-12-12.json`, isinya jujur termasuk kabar
+buruknya (belum ada tanda dipakai orang luar). Kuncinya sengaja kunci
+demo yang diterbitkan, biar siapa pun bisa mengaudit ulang; pemakaian
+serius wajib kunci rahasia sendiri. Audit ulang:
+
+```bash
+python3 -c "import json, agent_receipt as ar; \
+print(ar.audit_chain(json.load(open('examples/rantai-nyata-2026-12-12.json')), \
+key='kunci-demo-bukan-rahasia'))"
+# {'ok': True, 'total': 2, 'problems': [], ...}
+```
+
 ## Cara kerjanya
 
 Setiap tugas menghasilkan satu receipt JSON berisi:

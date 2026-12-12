@@ -1,0 +1,52 @@
+[
+  {
+    "schema_version": "1",
+    "receipt_id": "ac4db26f-2e71-4f38-bd2d-384c7a56d3fb",
+    "sequence": 1,
+    "agent_id": "agen-koordinator",
+    "task_id": "cek-trafik-unggulan",
+    "marker": "TRAFIK-20261212-01",
+    "brief_hash": "6a29c430be3b9dadd5f49b6542219d1c626cfc9c60364a62569ca251ddd27f30",
+    "result_hash": "00d6d26c89d20522028005b51c16bb6397b311557fb0bdfed4577cbd557a9f7a",
+    "evidence": [
+      {
+        "type": "link",
+        "value": "https://github.com/Dikri-Shadow/agent-skill-sync"
+      },
+      {
+        "type": "link",
+        "value": "https://github.com/Dikri-Shadow/chatbot-faq-umkm"
+      },
+      {
+        "type": "link",
+        "value": "https://github.com/Dikri-Shadow/agent-receipt"
+      }
+    ],
+    "status": "success",
+    "created_at": "2026-12-12T13:25:00+00:00",
+    "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "receipt_hash": "a7605fd1e527e4324c2c7567382c3702f205e7d2affcdd69a32b7ca9d3ee97cb",
+    "signature": "745ade244565c484bb33e1e14c97a76ec1405602eebebd236385df8a70bdbed3"
+  },
+  {
+    "schema_version": "1",
+    "receipt_id": "c5143bdd-66f9-4d9f-8287-44d4128d71ed",
+    "sequence": 2,
+    "agent_id": "agen-koordinator",
+    "task_id": "tes-agent-receipt",
+    "marker": "TES-20261212-01",
+    "brief_hash": "7b379b1a15691c7556ab96669306cdbed1e2cd5092dcc503876c87285cac7839",
+    "result_hash": "cf2775bf2d3edffc3017c40971c24c6ae329694bd5657031556ba15224c914d3",
+    "evidence": [
+      {
+        "type": "note",
+        "value": "keluaran unittest 23/23 OK, 12 des 2026"
+      }
+    ],
+    "status": "success",
+    "created_at": "2026-12-12T13:27:00+00:00",
+    "previous_hash": "a7605fd1e527e4324c2c7567382c3702f205e7d2affcdd69a32b7ca9d3ee97cb",
+    "receipt_hash": "4a07487e3eb3c7a5ae4be539a80eae156ad3296960d7f8ba0b2f021650a22393",
+    "signature": "92a99cf04c20c77eccc26dd2952fcefb5dde8dad91e51da8e657104e6bdbf5bb"
+  }
+]
